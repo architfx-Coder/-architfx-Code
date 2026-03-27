@@ -11,7 +11,7 @@
 
 ---
 
-## 👤 About Me
+##  About Me
 
 I'm a **Data Analyst** with a strong interest in **AI-powered analytics, automation, and financial data intelligence**. I build end-to-end analytical solutions — from raw data pipelines to interactive dashboards — that help businesses make faster, smarter decisions.
 
@@ -21,9 +21,9 @@ My work spans **real estate market analytics**, **predictive modelling framework
 
 ---
 
-## 🛠️ Technical Skills
+##  Technical Skills
 
-### 📊 Data Analytics & Visualization
+###  Data Analytics & Visualization
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
@@ -34,13 +34,13 @@ My work spans **real estate market analytics**, **predictive modelling framework
 ![Seaborn](https://img.shields.io/badge/Seaborn-3776AB?style=flat-square)
 ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
 
-### 🤖 AI & Machine Learning
+###  AI & Machine Learning
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square)
 ![XGBoost](https://img.shields.io/badge/XGBoost-FF6600?style=flat-square)
 
-### ⚙️ Engineering & Tools
+###  Engineering & Tools
 ![APIs / REST](https://img.shields.io/badge/REST_APIs-009688?style=flat-square)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
@@ -49,7 +49,7 @@ My work spans **real estate market analytics**, **predictive modelling framework
 
 ---
 
-## 🚀 Featured Projects
+##  Featured Projects
 
 | # | Project | Domain | Stack | Status |
 |---|---------|--------|-------|--------|
@@ -60,23 +60,23 @@ My work spans **real estate market analytics**, **predictive modelling framework
 
 ---
 
-## 📌 Pinned Highlights
+##  Pinned Highlights
 
-### 🏠 Chennai Real Estate Price Analysis
+###  Chennai Real Estate Price Analysis
 > Identified key price drivers across 15+ Chennai micro-markets. Delivered neighbourhood-level heatmaps and a regression model with 87% accuracy — equivalent to insights a real estate consultancy would charge ₹2L+ for.
 
-### 🤖 Predictive Modelling Framework
+###  Predictive Modelling Framework
 > Built a reusable ML framework for business forecasting. Automated feature engineering, model comparison, and report generation — cutting analysis time from days to hours.
 
-### 📡 API-Integrated Analytics Dashboard
+###  API-Integrated Analytics Dashboard
 > Connected live data from 3+ public APIs into a single real-time Streamlit dashboard. Reduced manual data collection by 100% through full automation.
 
-### 📈 AI FX / Macro Dashboard
+###  AI FX / Macro Dashboard
 > Combines live FX rates, macro indicators, and GPT-4-powered market commentary into one intelligence tool — the kind of dashboard used by FX desks at tier-1 banks.
 
 ---
 
-## 📈 GitHub Stats
+##  GitHub Stats
 
 <div align="center">
 
@@ -87,7 +87,7 @@ My work spans **real estate market analytics**, **predictive modelling framework
 
 ---
 
-## 📬 Let's Connect
+##  Let's Connect
 
 I'm open to **Data Analyst, Analytics Engineer, and AI/Automation roles** across fintech, finance, and tech.
 
